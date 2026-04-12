@@ -1,7 +1,16 @@
-// App.jsx - Complete Version with All Working Links and Real Images
+
 import React, { useState, useEffect } from 'react';
 import './index.css';
-import Project from './assets/componentes/ProjectCard';
+
+import perfilFoto from './assets/perfil.fot.jpeg';
+import bigImg from './assets/big.jpeg';
+import acaiImg from './assets/acaii.jpeg';
+import cadastraImg from './assets/cadastra-me.png';
+import ciclismoImg from './assets/ins.jpeg';
+import cursoImg from './assets/ft2.jpeg';
+import lancheImg from './assets/lanchonet.jpeg';
+import djangoImg from './assets/deg.jpeg';
+
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -216,8 +225,7 @@ function App() {
             </div>
           </div>
           <div className="hero-image">
-            {/* COLOQUE O CAMINHO CORRETO DA SUA FOTO DE PERFIL AQUI */}
-            <img src="/src/assets/perfil.fot.jpeg" alt="Lucas Henrique - Desenvolvedor" />
+            <img src={perfilFoto} alt="Lucas Henrique - Desenvolvedor" />
           </div>
         </div>
       </section>
@@ -226,8 +234,7 @@ function App() {
       <section className="about" id="about">
         <div className="about-container">
           <div className="about-image">
-            {/* COLOQUE O CAMINHO CORRETO DA SUA FOTO DA SEÇÃO SOBRE AQUI */}
-            <img src="/src/assets/big.jpeg" alt="Lucas Henrique" />
+            <img src={bigImg} alt="Lucas Henrique" />
           </div>
           <div className="about-text">
             <h2>Sobre Mim</h2>
@@ -309,7 +316,7 @@ function App() {
             {/* Projeto 1 - Monte seu Açaí */}
             <div className="project-card">
               <div className="project-image">
-                <img src="/src/assets/acaii.jpeg" alt="Monte seu açai" />
+                <img src={acaiImg} alt="Monte seu açai" />
               </div>
               <div className="project-info">
                 <h3>Monte o Seu Açaí</h3>
@@ -329,7 +336,7 @@ function App() {
             {/* Projeto 2 - Sistema de Cadastro */}
             <div className="project-card">
               <div className="project-image">
-                <img src="/src/assets/cadastra-me.png" alt="Cadastro Cliente" />
+                <img src={cadastraImg} alt="Cadastro Cliente" />
               </div>
               <div className="project-info">
                 <h3>Sistema de Cadastro</h3>
@@ -351,7 +358,7 @@ function App() {
             {/* Projeto 3 - Ciclismo Inscrição 2025 */}
             <div className="project-card">
               <div className="project-image">
-                <img src="/src/assets/ins.jpeg" alt="ciclismo" />
+                <img src={ciclismoImg} alt="ciclismo" />
               </div>
               <div className="project-info">
                 <h3>Ciclismo Inscrição 2025</h3>
@@ -372,7 +379,7 @@ function App() {
             {/* Projeto 4 - Curso Programação 2025 */}
             <div className="project-card">
               <div className="project-image">
-                <img src="/src/assets/ft2.jpeg" alt="curso programação 2025" />
+                <img src={cursoImg} alt="curso programação 2025" />
               </div>
               <div className="project-info">
                 <h3>Curso Programação 2025</h3>
@@ -393,7 +400,7 @@ function App() {
             {/* Projeto 5 - Hora do Lanche */}
             <div className="project-card">
               <div className="project-image">
-                <img src="/src/assets/lanchonet.jpeg" alt="lanchonet" />
+                <img src={lancheImg} alt="lanchonet" />
               </div>
               <div className="project-info">
                 <h3>Hora do Lanche</h3>
@@ -413,7 +420,7 @@ function App() {
             {/* Projeto 6 - Django e Python */}
             <div className="project-card">
               <div className="project-image">
-                <img src="/src/assets/deg.jpeg" alt="Projeto em andamento" />
+                <img src={djangoImg} alt="Projeto em andamento" />
               </div>
               <div className="project-info">
                 <h3>Django e Python</h3>
